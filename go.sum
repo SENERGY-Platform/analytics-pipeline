@@ -20,8 +20,8 @@ github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2 h1:E7NCS1SLDD2K
 github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2/go.mod h1:kvsSQEb3MU78D+Sepf39nTmLcIJiO4FeFwlcdYZ/PyU=
 github.com/SENERGY-Platform/go-service-base/util v1.1.0 h1:dsfWSfv+k0xr1kgasjIfw1UrvYL2G4QUmMvEwwNJi7c=
 github.com/SENERGY-Platform/go-service-base/util v1.1.0/go.mod h1:/gs/BaaSNwC+jbjsSgWDPoeMhfq8uJsf0WVQtyjP+wM=
-github.com/SENERGY-Platform/permissions-v2 v1.2.1 h1:lwVZNQuFrlqOHDLINYHU5Jo/vy1IUJK19J2L8qJ366M=
-github.com/SENERGY-Platform/permissions-v2 v1.2.1/go.mod h1:w+dan5zqy4/Qtp2kjXqf7djHBE/1WT5TIhXTnqsYpMM=
+github.com/SENERGY-Platform/permissions-v2 v1.2.2 h1:QxhWz7yblwDVXVwI0mU45znGH0vs/14YqBmkv3wE1+8=
+github.com/SENERGY-Platform/permissions-v2 v1.2.2/go.mod h1:w+dan5zqy4/Qtp2kjXqf7djHBE/1WT5TIhXTnqsYpMM=
 github.com/SENERGY-Platform/service-commons v0.0.0-20261201094949-965e4db3037c h1:96HXemZ0m3akf87CDP3xaBUGRqgD/FnTJSYkNPn93M4=
 github.com/SENERGY-Platform/service-commons v0.0.0-20261201094949-965e4db3037c/go.mod h1:dASBk5BzLBrjcR5pG2+x6jihClnOH+BFKt5IAAgnLQo=
 github.com/bradfitz/gomemcache v0.0.0-20260422231931-4d751bb6e37c h1:6Gpm9YYUEQx2T9zMsYolQhr6sjwwGtFitSA0pQsa7a8=
