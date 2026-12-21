@@ -8,7 +8,7 @@ require (
 	github.com/SENERGY-Platform/go-service-base/srv-info-hdl v0.2.0
 	github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2
 	github.com/SENERGY-Platform/go-service-base/util v1.1.0
-	github.com/SENERGY-Platform/permissions-v2 v1.2.2
+	github.com/SENERGY-Platform/permissions-v2 v1.3.2
 	github.com/SENERGY-Platform/service-commons v0.0.0-20261201094949-965e4db3037c
 	github.com/gin-contrib/cors v1.7.11
 	github.com/gin-contrib/requestid v1.0.10
@@ -22,6 +22,7 @@ require (
 	github.com/KyleBanks/depth v1.2.1 // indirect
 	github.com/SENERGY-Platform/developer-notifications v0.0.10 // indirect
 	github.com/SENERGY-Platform/go-env-loader v0.5.4 // indirect
+	github.com/SENERGY-Platform/models/go v0.0.0-20261210081758-236b35840102 // indirect
 	github.com/bytedance/gopkg v0.1.4 // indirect
 	github.com/bytedance/sonic v1.15.5 // indirect
 	github.com/bytedance/sonic/loader v0.5.3 // indirect
