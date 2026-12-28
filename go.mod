@@ -8,10 +8,10 @@ require (
 	github.com/SENERGY-Platform/go-service-base/srv-info-hdl v0.2.0
 	github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2
 	github.com/SENERGY-Platform/go-service-base/util v1.1.0
-	github.com/SENERGY-Platform/permissions-v2 v1.2.2
+	github.com/SENERGY-Platform/permissions-v2 v1.3.4
 	github.com/SENERGY-Platform/service-commons v0.0.0-20261201094949-965e4db3037c
-	github.com/gin-contrib/cors v1.7.11
-	github.com/gin-contrib/requestid v1.0.10
+	github.com/gin-contrib/cors v1.7.12
+	github.com/gin-contrib/requestid v1.0.11
 	github.com/gin-gonic/gin v1.12.0
 	github.com/google/uuid v1.6.0
 	go.mongodb.org/mongo-driver v1.17.10
@@ -22,6 +22,7 @@ require (
 	github.com/KyleBanks/depth v1.2.1 // indirect
 	github.com/SENERGY-Platform/developer-notifications v0.0.10 // indirect
 	github.com/SENERGY-Platform/go-env-loader v0.5.4 // indirect
+	github.com/SENERGY-Platform/models/go v0.0.0-20261210081758-236b35840102 // indirect
 	github.com/bytedance/gopkg v0.1.4 // indirect
 	github.com/bytedance/sonic v1.15.5 // indirect
 	github.com/bytedance/sonic/loader v0.5.3 // indirect
@@ -89,7 +90,7 @@ require (
 	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/exp v0.0.0-20261128033645-f63ec7c7eed0 // indirect
 	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
